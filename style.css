@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap');
+
+h1 {
+ font-family: 'pacifico', cursive ;
+font-size: 65px;
+letter-spacing: 8px;
+text-align: center;
+text-transform: uppercase;
+background: linear-gradient(blue,purple);
+background-clip: text;
+color: transparent;
+}
+
+span {
+    font-weight: bold;
+    color: gold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5)
+}
+
+#about p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+#lineup h2 {
+    font-size: 2.5em;
+    text-align: center;
+    border-bottom: 2px solid;
+    padding-bottom: 10px;
+}
+
+#lineup ul {
+    font-size: 1.1rem;
+    line-height: 2;
+}
+
+
+#tickets {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.custom-button {
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-color: #003366;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer; 
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+.custom-button:hover {
+    background-color: purple;
+    color: gold;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Press+Start+2P&display=swap');
+
+h4 {
+    font-family: 'Press Start 2P', cursive;
+   font-size: 28px;
+    letter-spacing: 18px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+body {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+
